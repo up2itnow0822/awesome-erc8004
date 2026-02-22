@@ -303,6 +303,7 @@ The reference implementation contracts are deployed on multiple testnets includi
 
 - **[ChaosChain SDK](https://github.com/ChaosChain/chaoschain/tree/main/packages/sdk)** - Full-featured JavaScript/TypeScript SDK
 - **[erc-8004-js](https://github.com/tetratorus/erc-8004-js)** - Lightweight JavaScript library
+- **[agentwallet-sdk](https://github.com/up2itnow0822/agent-wallet-sdk)** — Non-custodial ERC-8004 identity + x402 payment SDK for autonomous agents. Built on Base. Keys never leave device.
 
 #### Python
 
